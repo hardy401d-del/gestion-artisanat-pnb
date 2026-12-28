@@ -1,0 +1,5 @@
+{
+  "name": "gestion-artisanat-pnb",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
